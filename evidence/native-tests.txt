@@ -1,0 +1,31 @@
+test_directory (test_audit.AuditTests.test_directory) ... ok
+test_disjoint (test_audit.AuditTests.test_disjoint) ... ok
+test_duplicate_id (test_audit.AuditTests.test_duplicate_id) ... ok
+test_duplicate_keys (test_audit.AuditTests.test_duplicate_keys) ... ok
+test_duplicate_pair (test_audit.AuditTests.test_duplicate_pair) ... ok
+test_empty (test_audit.AuditTests.test_empty) ... ok
+test_exact_decimal (test_audit.AuditTests.test_exact_decimal) ... ok
+test_examples (test_audit.AuditTests.test_examples) ... ok
+test_extra_key (test_audit.AuditTests.test_extra_key) ... ok
+test_fifo (test_audit.AuditTests.test_fifo) ... ok
+test_invalid_ids (test_audit.AuditTests.test_invalid_ids) ... ok
+test_invalid_json (test_audit.AuditTests.test_invalid_json) ... ok
+test_invalid_spans (test_audit.AuditTests.test_invalid_spans) ... ok
+test_missing (test_audit.AuditTests.test_missing) ... ok
+test_missing_file (test_audit.AuditTests.test_missing_file) ... ok
+test_missing_key (test_audit.AuditTests.test_missing_key) ... ok
+test_overlap_bound (test_audit.AuditTests.test_overlap_bound) ... ok
+test_row_bound (test_audit.AuditTests.test_row_bound) ... ok
+test_same_name_different_sides (test_audit.AuditTests.test_same_name_different_sides) ... ok
+test_seeded_oracle (test_audit.AuditTests.test_seeded_oracle) ... ok
+test_size (test_audit.AuditTests.test_size) ... ok
+test_strict_coordinates (test_audit.AuditTests.test_strict_coordinates) ... ok
+test_symlink (test_audit.AuditTests.test_symlink) ... ok
+test_touching (test_audit.AuditTests.test_touching) ... ok
+test_unknown_id (test_audit.AuditTests.test_unknown_id) ... ok
+test_wrong_span (test_audit.AuditTests.test_wrong_span) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests
+
+OK

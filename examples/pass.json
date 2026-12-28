@@ -1,0 +1,1 @@
+{"left":[{"id":"A","start":"-0.25","end":"3"}],"right":[{"id":"B","start":1,"end":4},{"id":"C","start":3,"end":5}],"claims":[{"left_id":"A","right_id":"B","start":1,"end":"3.0"}]}
